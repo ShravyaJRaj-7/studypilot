@@ -1,0 +1,11 @@
+{
+  "daily_hours": 5,
+  "subjects": [
+    {"name": "Artificial Intelligence", "exam_date": "2026-12-14", "difficulty": 4, "confidence": 2.0, "credits": 4, "target_hours": 14},
+    {"name": "Machine Learning",        "exam_date": "2026-12-16", "difficulty": 5, "confidence": 1.5, "credits": 4, "target_hours": 16},
+    {"name": "Database Systems",        "exam_date": "2026-12-18", "difficulty": 3, "confidence": 3.5, "credits": 3, "target_hours": 8},
+    {"name": "Business Analytics",      "exam_date": "2026-12-21", "difficulty": 2, "confidence": 4.0, "credits": 2, "target_hours": 5}
+  ],
+  "log": [],
+  "issued_plans": {}
+}
